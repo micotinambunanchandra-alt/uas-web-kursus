@@ -15,5 +15,5 @@ Buka file index.html di browser.
 
 | Anggota | Halaman | HTML | CSS | JavaScript |
 | --- | --- | --- | --- | --- |
-| Chandra | Beranda, Katalog, Detail | 3 halaman itu | Header, footer, kartu | Data, pencarian, filter, detail, menu HP |
-| Falma | Tentang, Galeri, Fitur, Kontak | 4 halaman itu | Galeri, formulir, responsif | Lightbox, fitur interaktif, validasi formulir |
+| Chandra | Beranda, Katalog, Detail,Fitur | 3 halaman itu | Header, footer, kartu | Data, pencarian, filter, detail, menu HP |
+| Falma | Tentang, Galeri, Kontak | 4 halaman itu | Galeri, formulir, responsif | Lightbox, fitur interaktif, validasi formulir |
