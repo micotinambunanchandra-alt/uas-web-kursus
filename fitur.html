@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estimasi Biaya | Nama Kursus</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Nama Kursus</a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="katalog.html">Katalog</a>
+      <a href="fitur.html">Estimasi Biaya</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Estimasi Biaya</h1>
+    <form id="formEstimasi">
+      <label for="pilihProgram">Program</label>
+      <select id="pilihProgram"></select>
+
+      <label for="jumlahBulan">Lama belajar (bulan)</label>
+      <input id="jumlahBulan" type="number" value="1">
+
+      <button type="submit">Hitung</button>
+    </form>
+    <p id="pesanSalah"></p>
+    <p id="hasilEstimasi"></p>
+  </main>
+
+  <footer>Alamat kursus</footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
