@@ -27,3 +27,24 @@ if (daftar) {
   kategori.addEventListener("change", tampilkan);
   tampilkan();
 }
+
+const detail = document.querySelector("#detail");
+
+if (detail) {
+  const id = Number(new URLSearchParams(location.search).get("id"));
+  const p = PROGRAM.find(function (item) {
+    return item.id === id;
+  });
+
+  if (p) {
+    detail.innerHTML = "<h1>" + p.nama + "</h1><p>Kategori: " + p.kategori + "</p><p>Biaya: Rp" + p.harga + "</p>";
+    const terkait = document.querySelector("#terkait");
+    PROGRAM.forEach(function (x) {
+      if (x.kategori === p.kategori && x.id !== p.id) {
+        terkait.innerHTML += "<p><a href='detail.html?id=" + x.id + "'>" + x.nama + "</a></p>";
+      }
+    });
+  } else {
+    detail.innerHTML = "<h1>Program tidak ditemukan</h1>";
+  }
+}
