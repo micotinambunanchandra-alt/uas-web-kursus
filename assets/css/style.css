@@ -25,3 +25,32 @@ header a {
 footer {
   text-align: center;
 }
+.tombol-utama {
+  display: inline-block;
+  background: var(--utama);
+  color: white;
+  padding: 8px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.tombol-utama:hover {
+  transform: translateY(-3px);
+}
+
+article {
+  background: #f2f4f7;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  transition: box-shadow 0.3s;
+}
+
+article:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+section {
+  margin-bottom: 32px;
+}
