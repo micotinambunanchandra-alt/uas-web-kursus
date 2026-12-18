@@ -54,3 +54,24 @@ article:hover {
 section {
   margin-bottom: 32px;
 }
+#unggulan,
+#daftar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+img {
+  max-width: 100%;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  border-bottom: 3px solid #ffd166;
+}
