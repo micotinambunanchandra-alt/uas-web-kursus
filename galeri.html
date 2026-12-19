@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri Kegiatan | Bimbel Future Techno Course</title>
+  <meta name="description" content="Galeri dokumentasi kegiatan belajar di Bimbel Future Techno Course (FTC), Perumnas Pagarbatu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="header-situs">
+    <div class="kontainer nav-baris">
+      <a class="logo" href="tentang.html" aria-label="Bimbel FTC, beranda">
+        <span class="logo-tanda" aria-hidden="true">FTC</span>
+        <span>Future Techno Course</span>
+      </a>
+      <button class="tombol-menu" id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Navigasi utama">
+        <ul class="menu-nav" id="menu-nav">
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="galeri.html" class="active" aria-current="page">Galeri</a></li>
+          <li><a href="fitur.html">Kalkulator</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="hero" aria-labelledby="judul-halaman">
+      <div class="kontainer">
+        <h1 id="judul-halaman">Galeri Kegiatan FTC</h1>
+        <p>Dokumentasi suasana belajar di Bimbel Future Techno Course. Klik foto untuk memperbesar.</p>
+      </div>
+    </section>
+
+    <section class="seksi" aria-labelledby="judul-galeri">
+      <div class="kontainer">
+        <h2 id="judul-galeri" class="reveal">8 foto dokumentasi</h2>
+        <ul class="grid-galeri" id="grid-galeri">
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="0" aria-label="Perbesar foto: Kelas Calistung">
+                <img src="Assets/foto-1.jpg" alt="Siswa Calistung belajar membaca dengan kartu huruf berwarna" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Kelas Calistung</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-05">5 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 1</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="1" aria-label="Perbesar foto: Kelas Bahasa Inggris">
+                <img src="Assets/foto-2.jpg" alt="Siswa SD berlatih percakapan Bahasa Inggris secara interaktif" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Kelas Bahasa Inggris</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-07">7 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 2</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="2" aria-label="Perbesar foto: Kelas Matematika">
+                <img src="Assets/foto-3.jpg" alt="Pengajar membimbing siswa mengerjakan soal Matematika" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Kelas Matematika</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-09">9 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 1</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="3" aria-label="Perbesar foto: Kelas Komputer dan Microsoft">
+                <img src="Assets/foto-4.jpg" alt="Peserta belajar Microsoft Office di depan laptop" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Kelas Komputer dan Microsoft</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-12">12 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 3</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="4" aria-label="Perbesar foto: Kelas Coding">
+                <img src="Assets/foto-5.jpg" alt="Peserta kelas coding menulis kode dasar bersama pengajar" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Kelas Coding</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-14">14 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 2</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="5" aria-label="Perbesar foto: Suasana Caffe Teras Rumah">
+                <img src="Assets/foto-6.jpg" alt="Suasana teras rumah yang ditata seperti kafe untuk belajar" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Suasana Caffe Teras Rumah</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-16">16 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 3</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="6" aria-label="Perbesar foto: Spanduk FTC">
+                <img src="Assets/foto-7.jpg" alt="Spanduk Bimbel FTC dipasang di depan lokasi belajar" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Spanduk FTC</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-19">19 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 1</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="kartu-foto reveal">
+            <div class="foto-bungkus">
+              <button class="foto-tombol" type="button" data-index="7" aria-label="Perbesar foto: Foto bersama">
+                <img src="Assets/foto-8.jpg" alt="Siswa dan pengajar berfoto bersama setelah kelas selesai" loading="lazy">
+              </button>
+            </div>
+            <div class="foto-keterangan">
+              <h3>Foto bersama</h3>
+              <dl>
+                <dt>Lokasi</dt><dd>Bimbel FTC, Perumnas Pagarbatu Jl. Jeruk No. 198</dd>
+                <dt>Tanggal</dt><dd><time datetime="2026-10-21">21 Oktober 2026</time></dd>
+                <dt>Pemotret</dt><dd>Anggota Tim 2</dd>
+              </dl>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" aria-hidden="true">
+      <button class="lb-tombol lb-tutup" id="lb-tutup" type="button" aria-label="Tutup">&times;</button>
+      <button class="lb-tombol lb-sebelum" id="lb-sebelum" type="button" aria-label="Foto sebelumnya">&#8249;</button>
+      <img class="lightbox-gambar" id="lb-gambar" src="" alt="">
+      <button class="lb-tombol lb-berikut" id="lb-berikut" type="button" aria-label="Foto berikutnya">&#8250;</button>
+      <div class="lightbox-teks" id="lb-teks"></div>
+    </div>
+  </main>
+
+  <footer class="footer-situs">
+    <div class="kontainer">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-ftc">
+          <h2 id="footer-ftc">Bimbel Future Techno Course (FTC)</h2>
+          <p>Nongkrong di Caffe Teras Rumah dengan Fun dan Smart.</p>
+          <p>Perumnas Pagarbatu, Jalan Jeruk No. 198, Kab. Tapanuli Utara</p>
+        </section>
+        <nav aria-label="Navigasi footer">
+          <h2>Halaman</h2>
+          <p><a href="tentang.html">Tentang</a></p>
+          <p><a href="galeri.html">Galeri</a></p>
+          <p><a href="fitur.html">Kalkulator</a></p>
+          <p><a href="kontak.html">Kontak</a></p>
+        </nav>
+        <section aria-labelledby="footer-kontak">
+          <h2 id="footer-kontak">Kontak</h2>
+          <p>WA/Telepon: <a href="tel:0895405344134">0895 4053 44134</a></p>
+          <p>Pengelola: Sir. Samuel Lumbantobing, S.Tr.Kom</p>
+        </section>
+      </div>
+      <p class="footer-hak">&copy; 2026 Bimbel Future Techno Course (FTC). Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
