@@ -87,3 +87,16 @@ if (formEstimasi) {
 
   tampilkanHasil();
 }
+// Kartu muncul perlahan saat di-scroll
+const pengamat = new IntersectionObserver(function (daftarElemen) {
+  daftarElemen.forEach(function (elemen) {
+    if (elemen.isIntersecting) {
+      elemen.target.classList.add("tampil");
+    }
+  });
+});
+
+document.querySelectorAll("article").forEach(function (kartu) {
+  kartu.classList.add("sembunyi");
+  pengamat.observe(kartu);
+});
