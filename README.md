@@ -2,7 +2,7 @@
 
 - Nama tim: Duo Pintar
 - Tema: 6, Pendidikan dan Kursus
-- Objek nyata: (menyusul)
+- Objek nyata: Bimbel Future Techno Course (FTC), Perumnas Pagarbatu, Jalan Jeruk No. 198 (pengelola: Samuel Lumbantobing, S.Tr.Kom)
 
 ## Anggota
 1. Chandra Mico Tinambunan (NIM: 250305035)
