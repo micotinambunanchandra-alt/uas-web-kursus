@@ -3,30 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Detail Program | Future Tehno Course (FTC)(</title>
-  <link rel="icon" href="assets/img/logo.svg">
+  <title>Detail Program | Bimbel Future Techno Course (FTC)</title>
+  <meta name="description" content="Detail program, biaya, dan jadwal belajar di Bimbel Future Techno Course (FTC).">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header>
-    <a href="index.html"><img src="assets/img/logo.svg" alt="Logo bimbel, gambar buku terbuka" width="32" height="32"> Future Tehno Course (FTC)</a>
-    <nav>
-  <a href="index.html">Beranda</a>
-  <a href="katalog.html" aria-current="page">Katalog</a>
-  <a href="fitur.html">Estimasi Biaya</a>
-</nav>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="header-situs">
+    <div class="kontainer nav-baris">
+      <a class="logo" href="index.html" aria-label="Bimbel FTC, ke beranda">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <span>Future Techno Course</span>
+      </a>
+      <button class="tombol-menu" id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Navigasi utama">
+        <ul class="menu-nav" id="menu-nav">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html" class="active" aria-current="page">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="fitur.html">Estimasi Biaya</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <div id="detail"></div>
-    <a href="katalog.html">Kembali ke katalog</a>
-    <h2>Program Terkait</h2>
-    <div id="terkait"></div>
+  <main id="konten">
+    <section class="hero" aria-labelledby="judul-halaman">
+      <div class="kontainer">
+        <p class="slogan">Nongkrong di Caffe Teras Rumah dengan Fun dan Smart</p>
+        <h1 id="judul-halaman">Detail Program</h1>
+        <p id="ringkas-detail">Informasi lengkap program belajar di FTC.</p>
+      </div>
+    </section>
+
+    <section class="seksi" aria-label="Rincian program">
+      <div class="kontainer">
+        <div id="detail"></div>
+      </div>
+    </section>
+
+    <section class="seksi seksi-putih" id="seksi-terkait" aria-labelledby="judul-terkait" hidden>
+      <div class="kontainer">
+        <div class="seksi-kepala reveal"><h2 id="judul-terkait">Program terkait</h2></div>
+        <div class="grid-program" id="terkait"></div>
+      </div>
+    </section>
   </main>
 
-  <footer>Pagarbatu</footer>
+  <footer class="footer-situs">
+    <div class="kontainer">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-ftc">
+          <h2 id="footer-ftc">Bimbel Future Techno Course (FTC)</h2>
+          <p>Nongkrong di Caffe Teras Rumah dengan Fun dan Smart.</p>
+          <p>Perumnas Pagarbatu, Jalan Jeruk No. 198, Kab. Tapanuli Utara</p>
+        </section>
+        <nav aria-label="Navigasi footer">
+          <h2>Halaman</h2>
+          <p><a href="index.html">Beranda</a></p>
+          <p><a href="tentang.html">Tentang</a></p>
+          <p><a href="katalog.html">Katalog</a></p>
+          <p><a href="galeri.html">Galeri</a></p>
+          <p><a href="fitur.html">Estimasi Biaya</a></p>
+          <p><a href="kontak.html">Kontak</a></p>
+        </nav>
+        <section aria-labelledby="footer-kontak">
+          <h2 id="footer-kontak">Kontak</h2>
+          <p>WA/Telepon: <a href="tel:0895405344134">0895 4053 44134</a></p>
+          <p>Pengelola: Sir. Samuel Lumbantobing, S.Tr.Kom</p>
+        </section>
+      </div>
+      <p class="footer-hak">&copy; 2026 Bimbel Future Techno Course (FTC). Hak cipta dilindungi.</p>
+    </div>
+  </footer>
 
-  <script src="assets/js/data.js"></script>
+  <script src="data/data.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/katalog.js"></script>
 </body>
 </html>
