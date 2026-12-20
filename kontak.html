@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak dan Tim | Bimbel Future Techno Course (FTC)</title>
+  <meta name="description" content="Hubungi Bimbel Future Techno Course (FTC), kirim pesan, dan kenali anggota tim pembuat website.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="header-situs">
+    <div class="kontainer nav-baris">
+      <a class="logo" href="index.html" aria-label="Bimbel FTC, ke beranda">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <span>Future Techno Course</span>
+      </a>
+      <button class="tombol-menu" id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Navigasi utama">
+        <ul class="menu-nav" id="menu-nav">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="fitur.html">Estimasi Biaya</a></li>
+          <li><a href="kontak.html" class="active" aria-current="page">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="hero" aria-labelledby="judul-halaman">
+      <div class="kontainer">
+        <p class="slogan">Nongkrong di Caffe Teras Rumah dengan Fun dan Smart</p>
+        <h1 id="judul-halaman">Kontak dan Tim</h1>
+        <p>Tanyakan program atau daftar belajar di FTC. Pesan yang terkirim tersimpan di browser kamu.</p>
+      </div>
+    </section>
+
+    <section class="seksi" aria-labelledby="judul-form">
+      <div class="kontainer grid-2">
+        <div class="reveal">
+          <h2 id="judul-form">Kirim pesan</h2>
+          <form class="form-kartu" id="form-kontak" novalidate>
+            <div class="kolom">
+              <label for="nama">Nama lengkap</label>
+              <input type="text" id="nama" name="nama" autocomplete="name" aria-describedby="salah-nama">
+              <p class="pesan-salah" id="salah-nama"></p>
+            </div>
+            <div class="kolom">
+              <label for="wa">Nomor WhatsApp</label>
+              <input type="tel" id="wa" name="wa" inputmode="numeric" autocomplete="tel" placeholder="Contoh: 081234567890" aria-describedby="salah-wa">
+              <p class="pesan-salah" id="salah-wa"></p>
+            </div>
+            <div class="kolom">
+              <label for="program-minat">Pilihan program</label>
+              <select id="program-minat" name="program" aria-describedby="salah-program-minat">
+                <option value="">Pilih program</option>
+              </select>
+              <p class="pesan-salah" id="salah-program-minat"></p>
+            </div>
+            <div class="kolom">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" aria-describedby="salah-pesan"></textarea>
+              <p class="pesan-salah" id="salah-pesan"></p>
+            </div>
+            <div><button type="submit" class="tombol">Kirim pesan</button></div>
+            <p class="status-sukses" id="status-kirim" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <aside class="reveal" aria-labelledby="judul-info">
+          <div class="info-alamat">
+            <h2 id="judul-info">Hubungi langsung</h2>
+            <address>
+              <p>Perumnas Pagarbatu<br>Jalan Jeruk No. 198<br>Kabupaten Tapanuli Utara</p>
+            </address>
+            <p>WA/Telepon: <a href="tel:0895405344134">0895 4053 44134</a></p>
+            <p><a href="https://wa.me/62895405344134">Chat via WhatsApp</a></p>
+            <p>Pengelola: Sir. Samuel Lumbantobing, S.Tr.Kom</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="seksi seksi-putih" aria-labelledby="judul-terkirim">
+      <div class="kontainer">
+        <div class="seksi-kepala reveal">
+          <h2 id="judul-terkirim">Pesan terkirim</h2>
+        </div>
+        <ul class="daftar-riwayat" id="daftar-pesan"></ul>
+        <p id="pesan-kosong">Belum ada pesan terkirim.</p>
+      </div>
+    </section>
+
+    <section class="seksi" aria-labelledby="judul-tim">
+      <div class="kontainer">
+        <div class="seksi-kepala reveal">
+          <h2 id="judul-tim">Profil anggota tim</h2>
+          <p>Tim Duo Pintar, Pemrograman Web, tema Pendidikan dan Kursus.</p>
+        </div>
+        <ul class="profil-tim grid-program">
+          <li class="kartu reveal">
+            <h3>Chandra Mico Tinambunan</h3>
+            <p>NIM: 250305035</p>
+            <p>Bagian: Beranda, Katalog, Detail, dan Estimasi Biaya. Mengerjakan data, pencarian, filter, halaman detail, dan menu HP.</p>
+          </li>
+          <li class="kartu reveal">
+            <h3>Falma Risty Situmeang</h3>
+            <p>NIM: 250305031</p>
+            <p>Bagian: Tentang, Galeri, dan Kontak. Mengerjakan galeri, lightbox, formulir, dan validasi.</p>
+          </li>
+        </ul>
+        <p class="reveal">Repositori GitHub: <a href="https://github.com/micotinambunanchandra-alt/uas-web-kursus">github.com/micotinambunanchandra-alt/uas-web-kursus</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-situs">
+    <div class="kontainer">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-ftc">
+          <h2 id="footer-ftc">Bimbel Future Techno Course (FTC)</h2>
+          <p>Nongkrong di Caffe Teras Rumah dengan Fun dan Smart.</p>
+          <p>Perumnas Pagarbatu, Jalan Jeruk No. 198, Kab. Tapanuli Utara</p>
+        </section>
+        <nav aria-label="Navigasi footer">
+          <h2>Halaman</h2>
+          <p><a href="index.html">Beranda</a></p>
+          <p><a href="tentang.html">Tentang</a></p>
+          <p><a href="katalog.html">Katalog</a></p>
+          <p><a href="galeri.html">Galeri</a></p>
+          <p><a href="fitur.html">Estimasi Biaya</a></p>
+          <p><a href="kontak.html">Kontak</a></p>
+        </nav>
+        <section aria-labelledby="footer-kontak">
+          <h2 id="footer-kontak">Kontak</h2>
+          <p>WA/Telepon: <a href="tel:0895405344134">0895 4053 44134</a></p>
+          <p>Pengelola: Sir. Samuel Lumbantobing, S.Tr.Kom</p>
+        </section>
+      </div>
+      <p class="footer-hak">&copy; 2026 Bimbel Future Techno Course (FTC). Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
