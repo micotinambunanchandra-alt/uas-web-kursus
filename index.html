@@ -3,51 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Beranda | Future Techno Course (FTC)</title>
-  <link rel="icon" href="assets/img/logo.svg">
+  <title>Beranda | Bimbel Future Techno Course (FTC)</title>
+  <meta name="description" content="Bimbel Future Techno Course (FTC) di Tapanuli Utara: bimbingan belajar dan kursus komputer dengan suasana santai Caffe Teras Rumah.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header>
-   <a href="index.html"><img src="assets/img/logo.svg" alt="Logo bimbel, gambar buku terbuka" width="32" height="32"> Future Techno Course (FTC)</a> 
-    <nav>
-  <a href="index.html" aria-current="page">Beranda</a>
-  <a href="katalog.html">Katalog</a>
-  <a href="fitur.html">Estimasi Biaya</a>
-</nav>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="header-situs">
+    <div class="kontainer nav-baris">
+      <a class="logo" href="index.html" aria-label="Bimbel FTC, ke beranda">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <span>Future Techno Course</span>
+      </a>
+      <button class="tombol-menu" id="tombol-menu" type="button" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Navigasi utama">
+        <ul class="menu-nav" id="menu-nav">
+          <li><a href="index.html" class="active" aria-current="page">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="fitur.html">Estimasi Biaya</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-  <section>
-    <h1>Bimbel Future Techno Course (FTC)</h1>
-    <p>Nongkrong di caffe teras rumah dengan fun dan smart</p>
-    <a href="katalog.html" class="tombol-utama">Lihat Program</a>
-  </section>
+  <main id="konten">
+    <section class="hero" aria-labelledby="judul-halaman">
+      <div class="kontainer hero-grid">
+        <div>
+          <p class="slogan">Nongkrong di Caffe Teras Rumah dengan Fun dan Smart</p>
+          <h1 id="judul-halaman">Bimbel Future Techno Course (FTC)</h1>
+          <p>Bimbingan belajar dan kursus komputer di Perumnas Pagarbatu, Tapanuli Utara. Belajar Calistung, Bahasa Inggris, Matematika, sampai coding dengan suasana santai dan terarah.</p>
+          <a href="katalog.html" class="tombol">Lihat Program</a>
+        </div>
+        <figure class="hero-foto">
+          <img src="assets/img/WhatsApp%20Image%202026-12-20%20at%2016.25.39-100kb.jpg" alt="Anak-anak belajar di meja kayu panjang di teras kafe FTC, papan tulis putih terlihat di belakang" width="720" height="540">
+        </figure>
+      </div>
+    </section>
 
-  <section>
-    <h2>Keunggulan</h2>
-    <article>
-      <h3>Biaya terjangkau</h3>
-      <p>Biaya belajar mulai dari Rp80.000 per bulan, sehingga ramah untuk orang tua.</p>
-    </article>
-    <article>
-      <h3>Belajar santai dan menyenangkan</h3>
-      <p>Suasana belajar di caffe teras rumah yang fun dan smart, dengan 3x pertemuan per minggu.</p>
-    </article>
-    <article>
-      <h3>Dapat sertifikat</h3>
-      <p>Siswa mendapat sertifikat sebagai bukti perkembangan belajar.</p>
-    </article>
-  </section>
+    <section class="seksi" aria-labelledby="judul-keunggulan">
+      <div class="kontainer">
+        <div class="seksi-kepala reveal">
+          <h2 id="judul-keunggulan">Kenapa belajar di FTC?</h2>
+          <p>Tiga hal yang membuat siswa betah datang dan orang tua tenang.</p>
+        </div>
+        <div class="grid-3">
+          <article class="kartu reveal">
+            <div class="kartu-angka" aria-hidden="true">1</div>
+            <h3>Suasana santai ala kafe</h3>
+            <p>Teras rumah ditata seperti kafe kecil, sehingga siswa berani bertanya dan mencoba tanpa takut salah.</p>
+          </article>
+          <article class="kartu reveal">
+            <div class="kartu-angka" aria-hidden="true">2</div>
+            <h3>Biaya terjangkau</h3>
+            <p>Mulai Rp 80.000 per bulan untuk 3 kali pertemuan per minggu, agar mudah dijangkau keluarga sekitar.</p>
+          </article>
+          <article class="kartu reveal">
+            <div class="kartu-angka" aria-hidden="true">3</div>
+            <h3>Program lengkap bersertifikat</h3>
+            <p>Dari Calistung untuk anak TK sampai kelas komputer dan coding, dengan sertifikat kelulusan untuk kelas komputer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <section>
-    <h2>Program Unggulan</h2>
-    <div id="unggulan"></div>
-  </section>
-</main>
+    <section class="seksi seksi-putih" aria-labelledby="judul-unggulan">
+      <div class="kontainer">
+        <div class="seksi-kepala reveal">
+          <h2 id="judul-unggulan">Program unggulan</h2>
+          <p>Tiga program yang paling banyak dicari. Program lainnya ada di halaman <a href="katalog.html">Katalog</a>.</p>
+        </div>
+        <div class="grid-program" id="unggulan"></div>
+      </div>
+    </section>
+  </main>
 
-  <footer>Pagarbatu</footer>
- <script src="assets/js/data.js"></script>
-<script src="assets/js/main.js"></script>  
+  <footer class="footer-situs">
+    <div class="kontainer">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-ftc">
+          <h2 id="footer-ftc">Bimbel Future Techno Course (FTC)</h2>
+          <p>Nongkrong di Caffe Teras Rumah dengan Fun dan Smart.</p>
+          <p>Perumnas Pagarbatu, Jalan Jeruk No. 198, Kab. Tapanuli Utara</p>
+        </section>
+        <nav aria-label="Navigasi footer">
+          <h2>Halaman</h2>
+          <p><a href="index.html">Beranda</a></p>
+          <p><a href="tentang.html">Tentang</a></p>
+          <p><a href="katalog.html">Katalog</a></p>
+          <p><a href="galeri.html">Galeri</a></p>
+          <p><a href="fitur.html">Estimasi Biaya</a></p>
+          <p><a href="kontak.html">Kontak</a></p>
+        </nav>
+        <section aria-labelledby="footer-kontak">
+          <h2 id="footer-kontak">Kontak</h2>
+          <p>WA/Telepon: <a href="tel:0895405344134">0895 4053 44134</a></p>
+          <p>Pengelola: Sir. Samuel Lumbantobing, S.Tr.Kom</p>
+        </section>
+      </div>
+      <p class="footer-hak">&copy; 2026 Bimbel Future Techno Course (FTC). Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
