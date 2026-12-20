@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Bimbel FTC">
+  <rect width="64" height="64" rx="14" fill="#1D4ED8"/>
+  <path d="M10 18q11-5 22 4 11-9 22-4v28q-11-5-22 4-11-9-22-4z" fill="#FFFFFF"/>
+  <path d="M32 22v28" stroke="#1D4ED8" stroke-width="3"/>
+  <circle cx="32" cy="12" r="5" fill="#FACC15"/>
+</svg>
